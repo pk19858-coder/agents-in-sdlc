@@ -6,26 +6,26 @@ authors:
 lastUpdated: 2026-09-28
 ---
 
-첫걸음 워크숍은 기존 애플리케이션이나 구체적인 개발 시나리오 없이도 GitHub Copilot을 살펴볼 수 있도록 안내하는 입문 과정입니다. 각 워크숍은 작은 작업부터 시작하여 제품을 직접 사용하면서 익히고, 하나의 완전한 워크플로를 끝까지 진행합니다.
+첫걸음 워크숍은 기존 애플리케이션이나 상세한 개발 시나리오 없이도 GitHub Copilot을 살펴볼 수 있도록 안내하는 입문 과정입니다. 각 워크숍은 작은 단계부터 시작해 제품을 사용하는 동안 기능을 소개하고 전체 워크플로를 안내합니다.
 
-모든 워크숍에서 빈 폴더로 시작하여 동일한 Space Quiz를 만듭니다. 배우고 싶은 도구를 선택하거나, 여러 워크숍을 완료하여 도구별 작업 방식을 비교할 수 있습니다.
+모든 워크숍은 빈 폴더에서 동일한 Space Quiz를 만듭니다. 따라서 배우고 싶은 도구를 선택하거나 여러 워크숍을 완료해 각 도구의 작동 방식을 비교할 수 있습니다.
 
 > [!NOTE]
-> 이 워크숍은 [James Montemagno][james]가 만들었으며, [MIT License][source-license]로 제공하는 [First Steps with GitHub Copilot][source-lab]을 바탕으로 구성했습니다.
+> 이 워크숍은 [James Montemagno][james]가 만들었으며, [MIT License][source-license]로 제공되는 [First Steps with GitHub Copilot][source-lab]을 바탕으로 수정했습니다.
 
 ## 워크숍
 
-### [GitHub Copilot app 둘러보기][copilot-app]
+### [GitHub Copilot 앱 둘러보기][copilot-app]
 
-빈 폴더에서 다채로운 Space Quiz를 만들고 개발 사이클을 진행합니다. 생성, 개선, 테스트, 프로젝트 지침 작성, 게시, 작업 계획, 이슈 구현, 풀 리퀘스트(Pull request) 검토 및 병합, 반복 작업 자동화, Canvas 확장 탐색을 수행합니다.
+빈 폴더에서 다채로운 Space Quiz를 만들고 개발 루프를 따라 진행합니다. 프로젝트를 만들고 다듬고 테스트하며, 프로젝트 지침을 작성하고 게시하고, 작업을 계획하고 이슈를 구현하며, 끌어오기 요청을 검토하고 병합하고, 반복 작업을 자동화하고 Canvas 확장을 살펴봅니다.
 
 ### [GitHub Copilot CLI 첫걸음][copilot-cli]
 
-터미널 중심의 작업 사이클을 익힙니다. Git에 기록하기 전에 빌드하고 변경 사항을 검토하며, 워크트리(Worktree)에서 세션을 나란히 실행하고, 편집 전에 계획을 세우고, 컨텍스트를 관리합니다. 이어서 셸을 벗어나지 않고 작업을 생성하고 병합하고 위임합니다.
+터미널 중심 워크플로를 익힙니다. Git이 파일을 쓰기 전에 빌드 결과와 diff를 검토하고, worktree에서 여러 세션을 나란히 실행하고, 편집 전에 계획하고, 컨텍스트를 관리한 다음 셸을 벗어나지 않고 작업을 만들고 병합하고 위임합니다.
 
 ### [Visual Studio Code 첫걸음][vscode]
 
-편집기 중심의 작업 사이클을 사용합니다. 워크스페이스에서 빌드하고, 통합 브라우저로 요소를 다듬고, 컨텍스트를 살펴보고, Git에 기록하기 전에 테스트하고, 편집 전에 계획을 세웁니다. 또한 VS Code를 벗어나지 않고 GitHub 도구로 이슈, 풀 리퀘스트, 클라우드 세션을 처리합니다.
+편집기 중심 워크플로를 사용합니다. 워크스페이스에서 빌드하고, 통합 브라우저에서 요소를 다듬고, 컨텍스트를 살펴보고, Git이 파일을 쓰기 전에 테스트하고, 편집 전에 계획합니다. VS Code를 벗어나지 않고 GitHub 도구로 이슈, 끌어오기 요청, 클라우드 세션을 관리합니다.
 
 [james]: https://github.com/jamesmontemagno
 [source-lab]: https://github.com/jamesmontemagno/first-steps-with-github-copilot

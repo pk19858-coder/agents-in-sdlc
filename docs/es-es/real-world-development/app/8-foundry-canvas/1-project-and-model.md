@@ -46,7 +46,7 @@ El repositorio de ejemplo incluye un script de exportación que proporciona al a
 8. En esta sesión del worktree vinculada a la incidencia, sustituye la indicación predeterminada `/fix-issue` del cuadro de indicaciones por:
 
    ```plaintext
-   Install the project dependencies, seed the database, then run the existing db:export script. Show me the command output and summarize the shape and grounding limits of db/catalog.json.
+   Instala las dependencias del proyecto, inicializa la base de datos con los datos de ejemplo y, después, ejecuta el script existente db:export. Muéstrame la salida de los comandos y resume la estructura y los límites de fundamentación de db/catalog.json.
    ```
 
 9. Revisa la salida de los comandos. Copilot debería ejecutar el equivalente a:
@@ -92,7 +92,7 @@ Crear primero el proyecto y la implementación en el chat permite que Canvas se 
 13. En la misma sesión de la incidencia, introduce:
 
     ```plaintext
-    Use the Microsoft Foundry skill to create a resource group named rg-tailspin-toys and a Foundry project named tailspin-toys.
+    Utiliza la habilidad de Microsoft Foundry para crear un grupo de recursos llamado rg-tailspin-toys y un proyecto de Foundry llamado tailspin-toys.
     ```
 
     ![Crear un proyecto de Foundry](../../../../_images/app-8-foundry-project-created.png)
@@ -100,7 +100,7 @@ Crear primero el proyecto y la implementación en el chat permite que Canvas se 
 14. Pide a Copilot que recomiende un modelo. Los criterios de aceptación de la incidencia ya están en el contexto porque la sesión se inició desde ella:
 
     ```plaintext
-    Use the Microsoft Foundry skill to recommend two or three current chat models in the tailspin-toys project that meet this issue's acceptance criteria. Explain the tradeoffs and wait for me to choose.
+    Utiliza la habilidad de Microsoft Foundry para recomendar dos o tres modelos de chat actuales del proyecto tailspin-toys que cumplan los criterios de aceptación de esta incidencia. Explica las ventajas e inconvenientes y espera a que elija uno.
     ```
 
 15. Confirma que Copilot carga la habilidad `microsoft-foundry` y elige un modelo disponible según sus ventajas e inconvenientes. La guía de inicio rápido de agentes hospedados de Microsoft Foundry utiliza actualmente `gpt-5.4-mini`, pero la disponibilidad y la cuota varían según la región.
@@ -110,7 +110,7 @@ Crear primero el proyecto y la implementación en el chat permite que Canvas se 
 16. Pide a Copilot que implemente el modelo elegido y revisa el proyecto de destino y el coste antes de aprobarlo:
 
     ```plaintext
-    Deploy the model I selected to the tailspin-toys Foundry project, using the model name as the deployment name.
+    Implementa el modelo que he seleccionado en el proyecto de Foundry tailspin-toys y utiliza el nombre del modelo como nombre de la implementación.
     ```
 
 > [!TIP]
@@ -129,7 +129,7 @@ Esta comprobación verifica el proyecto y el modelo antes de que exista código 
 20. En la misma sesión, escribe:
 
     ```plaintext
-    Usa la habilidad de Microsoft Foundry para probar directamente el modelo que he implementado en el proyecto tailspin-toys sin crear un agente. Basa la respuesta en el contenido de @db/catalog.json y pregunta: «Me encantan los juegos de rompecabezas sobre la búsqueda de errores. ¿Qué debería apoyar y cuánto dinero ha recaudado?». Muéstrame la respuesta y metadatos útiles, como los tokens utilizados y el tiempo de respuesta, solo si están disponibles. Usa mi sesión de Azure existente. No muestres credenciales, modifiques archivos ni crees recursos.
+    Usa la habilidad de Microsoft Foundry para probar directamente el modelo que he implementado en el proyecto tailspin-toys sin crear un agente. Basa la respuesta en el contenido de @db/catalog.json y pregunta: «Me encantan los juegos de puzles sobre encontrar errores. ¿Qué juego debería apoyar y cuánto ha recaudado?». Muéstrame la respuesta y metadatos útiles, como los tokens utilizados y el tiempo de respuesta, solo si están disponibles. Usa mi sesión de Azure existente. No muestres credenciales, modifiques archivos ni crees recursos.
     ```
 
 21. Revisa la respuesta. Debe recomendar únicamente un juego real de `db/catalog.json`, usar el título, el editor y la valoración correctos, y explicar que la información de financiación no está disponible. Si el modelo inventa un juego, datos del catálogo o una cantidad de financiación, compara otro modelo recomendado antes de continuar.
